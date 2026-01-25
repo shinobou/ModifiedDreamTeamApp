@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ModifiedDreamTeamApp">
         <activity
+            android:name=".BioStudent1"
+            android:exported="false" />
+        <activity
             android:name=".BioStudent5"
             android:exported="false" />
         <activity
