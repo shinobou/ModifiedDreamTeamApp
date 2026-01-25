@@ -12,16 +12,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ModifiedDreamTeamApp">
         <activity
-            android:name=".StudentFiveActivity"
+            android:name=".BioStudent1"
             android:exported="false" />
         <activity
-            android:name=".StudentFourActivity"
+            android:name=".BioStudent5"
             android:exported="false" />
         <activity
-            android:name=".StudentThreeActivity"
+            android:name=".BioStudent4"
             android:exported="false" />
         <activity
-            android:name=".StudentTwoActivity"
+            android:name=".BioStudent3"
+            android:exported="false" />
+        <activity
+            android:name=".BioStudent2"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
