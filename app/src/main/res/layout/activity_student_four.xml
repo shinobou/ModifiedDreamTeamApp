@@ -46,7 +46,7 @@
         android:id="@+id/txtBio"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="Student Four a motivated learner with a positive attitude and a willingness to grow.."
+        android:text="Student Four a motivated learner with a positive attitude and a willingness to grow."
         android:textSize="14sp"
         android:textAlignment="center"
         android:layout_marginTop="16dp"
