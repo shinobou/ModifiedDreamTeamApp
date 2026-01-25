@@ -10,7 +10,7 @@
         android:id="@+id/imgStudent"
         android:layout_width="160dp"
         android:layout_height="160dp"
-        android:src="@drawable/student1_background"
+        android:src="@drawable/student1"
         android:scaleType="centerCrop"
         android:contentDescription="Student 1 Photo"
         app:layout_constraintTop_toTopOf="parent"

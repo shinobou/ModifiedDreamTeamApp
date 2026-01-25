@@ -12,23 +12,23 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         findViewById<Button>(R.id.btnStudent1).setOnClickListener {
-            startActivity(Intent(this, StudentOneActivity::class.java))
+            startActivity(Intent(this, BioStudent1::class.java))
         }
 
         findViewById<Button>(R.id.btnStudent2).setOnClickListener {
-            startActivity(Intent(this, StudentTwoActivity::class.java))
+            startActivity(Intent(this, BioStudent2::class.java))
         }
 
         findViewById<Button>(R.id.btnStudent3).setOnClickListener {
-            startActivity(Intent(this, StudentThreeActivity::class.java))
+            startActivity(Intent(this, BioStudent3::class.java))
         }
 
         findViewById<Button>(R.id.btnStudent4).setOnClickListener {
-            startActivity(Intent(this, StudentFourActivity::class.java))
+            startActivity(Intent(this, BioStudent4::class.java))
         }
 
         findViewById<Button>(R.id.btnStudent5).setOnClickListener {
-            startActivity(Intent(this, StudentFiveActivity::class.java))
+            startActivity(Intent(this, BioStudent5::class.java))
         }
     }
 }

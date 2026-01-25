@@ -18,7 +18,7 @@
             android:name=".BioStudent5"
             android:exported="false" />
         <activity
-            android:name=".BioStudent6"
+            android:name=".BioStudent4"
             android:exported="false" />
         <activity
             android:name=".BioStudent3"
